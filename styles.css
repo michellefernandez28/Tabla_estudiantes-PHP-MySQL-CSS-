@@ -1,0 +1,54 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 16 feb 2026, 11:45:40 a.m.
+    Author     : miche
+*/
+
+body {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    background:  lightgray;
+    color: black;
+    padding: 20px;
+}
+
+
+table {
+    margin: 0 auto;
+    width: 70%;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background: rosybrown;
+}
+
+td{
+     background: mistyrose;
+}
+
+.aprobado {
+    color: black;
+    font-weight: bold;
+    background: cadetblue;
+}
+
+
+.reprobado {
+    color: black;
+    font-weight: bold;
+    background: lightcoral;
+}
+
+
